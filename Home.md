@@ -1,1 +1,1 @@
-Welcome to the Sparta Robotica C++ Program wiki! Here I will be documenting the install process and how to use C++ in context of the FRC program for the class just in case I'm not available to talk about it.
+Welcome to the Sparta Robotica C++ Program wiki! Here I will be documenting the install process and how to use C++ in context of the FRC program for the class just in case I'm not available or if I'm gone for the day
